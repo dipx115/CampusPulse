@@ -1,0 +1,6 @@
+{
+  "name": "CampusPulse",
+  "description": "Smart student banking and spending insights app with instant wallet tracking, Nigerian bank SMS/CSV import, broke countdown forecast, and downloadable daily reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
